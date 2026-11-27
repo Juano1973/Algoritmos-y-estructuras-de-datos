@@ -39,7 +39,7 @@ func countinggsortt_peliculas(arreglo []pelicula, k int, f func(pelicula) int) [
 	return ordenado
 }
 
-func main() {
+func maiin() {
 	p1 := new(pelicula)
 	p1.nombre = "Donnie Darko"
 	p1.genero = "thriller"

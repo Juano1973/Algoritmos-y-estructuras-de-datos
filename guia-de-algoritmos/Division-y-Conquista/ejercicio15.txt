@@ -1,0 +1,19 @@
+
+
+
+
+En Strassen
+log_2(7) > c
+2.807354922 
+
+
+El que plantean
+
+a: A
+b: 4
+c: 2
+
+log_4(A) > 2
+El maximo que puede tomar es 48
+
+

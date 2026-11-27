@@ -1,0 +1,14 @@
+
+Para que un algoritmo de division y conquista sea de complejidad O(log n),
+el problema se tiene que partir a la mitad en cada ejecucion, y solo tiene que haber
+un llamado recursivo (el cual se lleve solamente la mitad del problema)
+Tambien, cada operacion que se haga que no sea recursividad, tiene que ser de tiempo constante
+
+Por teorema maestro
+
+a = 1
+b = 2
+c = 1
+
+log_2(1) = 0 = 0
+La complejidad da O(n^0 log n)
