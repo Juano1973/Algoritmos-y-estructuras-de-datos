@@ -1,0 +1,10 @@
+ 
+
+
+Imagino que en esta implementacion de la cola, siempre hay un puntero q
+apunte al elemento central, osea, desde que se inicia hay un puntero,
+y a medida que se agregan o quitan elementos de la cola, se mueve para la izquierda
+o para la derecha el puntero
+en esta implementacion, cada nodo tiene un puntero tanto al anterior como al siguiente
+
+

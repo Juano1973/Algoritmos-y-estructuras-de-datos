@@ -1,0 +1,63 @@
+
+Argentina 6 - Serbia y Montenegro 0; Brasil 1 - Alemania 7; España 1 - Paises Bajos 0;
+Francia 4 - Croacia 2; Argentina 3 - Croacia 0; Brasil 2 - Alemania 0;
+Polonia 0 - México 0; Argentina 2 - Australia 1; Brasil 1 - Chile 1;
+Argentina 2 - Inglaterra 0; Alemania 3 - Italia 3; Liechtenstein 0 - San Marino 1
+
+
+
+primero ordenaria por diferencia de goles
+Argentina 6 - Serbia y Montenegro 0  6
+Brasil 1 - Alemania 7 6
+España 1 - Paises Bajos 0 1
+Francia 4 - Croacia 2 2 
+Argentina 3 - Croacia 0 3
+Brasil 2 - Alemania 0 2
+Polonia 0 - México 0 0
+Argentina 2 - Australia 1 1
+Brasil 1 - Chile 1 0
+Argentina 2 - Inglaterra 0 2
+Alemania 3 - Italia 3 0  
+Liechtenstein 0 - San Marino 1 1
+
+Argentina 6 - Serbia y Montenegro 0  6
+Brasil 1 - Alemania 7 6
+Argentina 3 - Croacia 0 3
+Francia 4 - Croacia 2 2 
+Brasil 2 - Alemania 0 2
+Argentina 2 - Inglaterra 0 2
+España 1 - Paises Bajos 0 1
+Argentina 2 - Australia 1 1
+Liechtenstein 0 - San Marino 1 1
+Polonia 0 - México 0 0
+Brasil 1 - Chile 1 0
+Alemania 3 - Italia 3 0
+
+
+Ahora ordeno por cantidad de goles
+Argentina 6 - Serbia y Montenegro 0  6
+Brasil 1 - Alemania 7 8
+España 1 - Paises Bajos 0 1
+Francia 4 - Croacia 2 6 
+Argentina 3 - Croacia 0 3
+Brasil 2 - Alemania 0 2
+Polonia 0 - México 0 0
+Argentina 2 - Australia 1 3
+Brasil 1 - Chile 1 2
+Argentina 2 - Inglaterra 0 2
+Alemania 3 - Italia 3 6  
+Liechtenstein 0 - San Marino 1 1
+
+
+Brasil 1 - Alemania 7 8
+Argentina 6 - Serbia y Montenegro 0  6
+Francia 4 - Croacia 2 6 
+Alemania 3 - Italia 3 6 
+Argentina 3 - Croacia 0 3
+Argentina 2 - Australia 1 3
+Brasil 2 - Alemania 0 2
+Brasil 1 - Chile 1 2
+Argentina 2 - Inglaterra 0 2
+España 1 - Paises Bajos 0 1
+Liechtenstein 0 - San Marino 1 1
+Polonia 0 - México 0 0

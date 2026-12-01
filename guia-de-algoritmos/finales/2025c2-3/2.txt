@@ -1,0 +1,66 @@
+package main
+
+
+ existe, devuelve esa clave y true; si no, devuelve el valor cero y false.
+
+func buscarClaveEquivalente[K any, V any](dic Diccionario[K, V], objetivo K, igualdad func(K, K) bool) (K, bool) {
+	if dic.Pertenece(objetivo) {
+		return objetivo, true
+	}
+	var encontrada K
+	existe := false
+	dic.Iterar(func(clave K, _ V) bool {
+		if igualdad(clave, objetivo) {
+			encontrada = clave
+			existe = true
+			return false // corta la iteración
+		}
+		return true
+	})
+	return encontrada, existe
+}
+
+func (h *hashCerrado[K, V]) Invertir(igualdad func(V, V) bool) Diccionario[V, Lista[K]] {
+	invertido := CrearHashCerrado[V, Lista[K]]()
+
+	for _, celda := range h.tabla {
+		if celda.estado != OCUPADO {
+			continue
+		}
+
+		claveDestino, existe := buscarClaveEquivalente(invertido, celda.valor, igualdad)
+		if !existe {
+			lista := CrearListaEnlazada[K]()
+			lista.InsertarUltimo(celda.clave)
+			invertido.Guardar(celda.valor, lista)
+		} else {
+			invertido.Obtener(claveDestino).InsertarUltimo(celda.clave)
+		}
+	}
+
+	return invertido
+}
+
+func (h *hashAbierto[K, V]) Invertir(igualdad func(V, V) bool) Diccionario[V, Lista[K]] {
+	invertido := CrearHashAbierto[V, Lista[K]]()
+
+	for _, bucket := range h.tabla {
+		if bucket == nil {
+			continue
+		}
+		for iter := bucket.Iterador(); iter.HaySiguiente(); iter.Siguiente() {
+			par := iter.VerActual()
+
+			claveDestino, existe := buscarClaveEquivalente(invertido, par.dato, igualdad)
+			if !existe {
+				lista := CrearListaEnlazada[K]()
+				lista.InsertarUltimo(par.clave)
+				invertido.Guardar(par.dato, lista)
+			} else {
+				invertido.Obtener(claveDestino).InsertarUltimo(par.clave)
+			}
+		}
+	}
+
+	return invertido
+}

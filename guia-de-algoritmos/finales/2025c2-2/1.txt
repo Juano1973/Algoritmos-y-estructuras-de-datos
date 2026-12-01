@@ -1,0 +1,9 @@
+
+
+
+Para implementar una Pila enlazada donde todas sus primitivas son de tiempo constante,
+la implementaria con nodos, los cuales siempre apunten al que esta "abajo" en la Pila
+Por lo que desencolar seria simplemente mover el tope de la pila al que esta abajo del actual,
+y encolar, seria cambiar el tope de la pila a un nuevo nodo, al cual se le asigna como anterior el actual tope de la pila
+para la cantidad, simplemente tendria que tener un contador que se incremente o decremente cuando
+se apile o desapile

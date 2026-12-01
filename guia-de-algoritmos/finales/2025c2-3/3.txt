@@ -1,0 +1,24 @@
+
+
+
+basicamente, para resolver este problema, bastaria con encontrar uno que llegue
+a todos los vertices del grafo, y buscar que vertices componen un ciclo con ese que encontramos
+ya que si uno llega a todos los vertices del grafo, si o si van a ser vertices madre
+todos los que lleguen a el (y todos los que lleguen a el van a formar parte de un ciclo)
+
+
+primero haria un bucle que como largo tenga la cantidad de vertices del grafo,
+luego junto con un set global de visitados, cada vez q me encuentro con un vertice no visitado
+realizo un recorrido dfs sobre el, y lo marco como posible candidato
+
+al finalizar,el ultimo vertice que haya sido marcado como candidato, sera el vertice madre (o el unico candidato posible a serlo),
+ya que si llegamos al final y hay uno o mas vertices sin recorrer, despues de hacer un dfs
+desde el vertice madre, no quedarian vertices sin visitar.
+
+con el candidato seleccionado, realizamos un dfs desde el para corroborar que llegue a todos los vertice del grafo
+
+A partir de ahi, lo que haria seria implementar un algoritmo de tarjan para encontrar
+componentes fuertemente conexas,(con pila y estructuras de orden y más bajo,
+desapilando cada CFC cuando mas_bajo[v] == orden[v], que marca la raíz de la componente) 
+y me quedo con todos los vértices que integran la misma CFC que el 
+candidato. Esos son los vértices madre del grafo dirigido

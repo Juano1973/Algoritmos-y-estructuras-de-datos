@@ -1,0 +1,38 @@
+Messi (10); Penaldo (7); Pelé (10); Dibu (23); Redondo (5); Maldini (3); Zidane (10);
+Di Maria (11); Barros Schelotto (7); Palermo (9); Riquelme (10); Ronaldo (9);
+Rivaldo (11); De Paul (7); Iniesta (8); Mascherano (14); Kross (8)
+
+
+primero se cuentan las frecuencias:
+Messi (10); Penaldo (7); Pelé (10); Dibu (23); Redondo (5); Maldini (3); Zidane (10);
+Di Maria (11); Barros Schelotto (7); Palermo (9); Riquelme (10); Ronaldo (9);
+Rivaldo (11); De Paul (7); Iniesta (8); Mascherano (14); Kross (8)
+
+
+3: 1
+5: 1
+7: 3
+8: 2
+9: 2
+10: 4
+11: 2
+14: 1
+23: 1
+
+luego cuento los inicios
+
+3: 0
+5: 1
+7: 2
+8: 5
+9: 7
+10: 9
+11: 13
+14: 15
+23: 16
+
+
+luego voy insertando en el arreglo los numeros ordenados en la posicion de
+sus inicios
+
+3 5 7 7 7 8 8 9 9 10 10 10 10 11 11 14 23

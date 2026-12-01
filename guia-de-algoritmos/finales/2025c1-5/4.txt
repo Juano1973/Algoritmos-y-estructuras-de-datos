@@ -1,0 +1,14 @@
+
+
+
+Basicamente, resolveria este problema implementando un orden topologico
+ya que gracias al mismo, tendria la "ruta" u "orden" en el que
+tendria que compilar un modulo antes que el otro. 
+
+
+La complejidad del mismo es O(V + E) ya que recorro todos los vertices,
+ya que primero cuentos cuantos vertices inciden en cada uno,
+y luego paso por cada uno al momento de "desbloquearse"
+
+y E ya que paso por todas las aristas una vez(ya sea para agregar a la cola 
+o para decrementar en uno el contador de cuanto falta para que pueda agregarlo a la cola)

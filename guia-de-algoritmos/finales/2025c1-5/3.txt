@@ -1,0 +1,11 @@
+
+
+
+Para tener primitivas de tiempo constante dentro del ABB que nos
+devuelvan el maximo y el minimo del arbol en tiempo constante,
+tendriamos que tener dos punteros, uno al elemento mas izquierdo del arbol
+y otro al mas derecho. Cosa que al insertar un elemento, si es mas chico que el mas izquierdo,
+pase a ser el nuevo minimo, y si es mas grande que el mas derecho, pasa a ser el maximo.
+
+Siempre que retiramos del arbol el mas izquierdo o el mas derecho, tendriamos que hacer una busqueda
+de quien es el nuevo elemento mas izquierdo o mas derecho

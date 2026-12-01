@@ -1,0 +1,22 @@
+
+
+
+
+
+
+
+
+a.
+Selection sort ignora que las dos mitades esten ordenadas,
+por lo que es desperdiciar todo el laburo de unir
+El algoritmo resultante tiene complejidad O(n^2)
+
+
+
+b.
+
+
+
+
+
+c.
